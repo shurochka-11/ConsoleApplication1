@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Dead beef!\n"<< endl;
+    cout << "Dead beef! second try \n"<< endl;
 }
 
